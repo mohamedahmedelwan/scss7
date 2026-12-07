@@ -1,0 +1,9 @@
+@use "variables" as*;
+@use "parient";
+@use "header";
+@use "left";
+@use "right";
+@use "footer";
+body{
+    background-color: rgba(57, 149, 220, 0.601);
+}

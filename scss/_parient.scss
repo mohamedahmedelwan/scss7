@@ -1,0 +1,38 @@
+@use "variables" as *;
+
+.parient {
+  box-sizing: border-box;         // الـ padding يتحسب جوه العرض (مهم للريسبونسف)
+  width: 84%;
+  min-height: 75vh;               // حد أدنى، ولو المحتوى أكبر الكارت بيكبر
+  margin: 5% auto;
+  padding: 40px clamp(1.5rem, 10%, 134px) 0;
+  background: $background;
+  border-radius: 12px;
+  box-shadow: 0 24px 48px rgba(20, 40, 80, 0.25);
+  overflow: hidden;               // أي حاجة بتخرج عن الكارت تتقص جواه
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto 1fr;   // الهيدر / الشمال + اليمين
+  column-gap: 2rem;
+
+  @media (max-width: 1200px) {
+    width: 88%;
+  }
+
+  // تابلت عمودي وموبايل: عمود واحد (هيدر / نص / صورة)
+  @media (max-width: 900px) {
+    width: 92%;
+    min-height: auto;
+    margin: 24px auto;
+    padding-top: 28px;
+    padding-inline: clamp(1.25rem, 6%, 60px);
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto 440px;
+  }
+
+  @media (max-width: 480px) {
+    width: 94%;
+    grid-template-rows: auto auto 360px;
+  }
+}

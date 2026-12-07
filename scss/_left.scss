@@ -1,0 +1,95 @@
+@use "variables" as *;
+
+.left {
+  align-self: center;             // يتوسّط رأسيًا تحت الهيدر
+  position: relative;
+  z-index: 2;                     // فوق صورة الشخص
+  padding: 20px 0;
+
+  h1 {
+    font-size: clamp(32px, 3vw, 52px);
+    line-height: 1.15;
+    font-weight: 700;
+    color: $fcolor;
+    margin: 0 0 24px;
+  }
+
+  &__text {
+    max-width: 380px;
+    font-size: 14px;
+    line-height: 1.7;
+    color: $fcolor;
+    margin: 0 0 32px;
+  }
+
+  &__buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+
+    .btn {
+      padding: 12px 30px;
+      border-radius: 50px;
+      font-size: 13px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform 0.2s;
+
+      &:hover { transform: translateY(-2px); }
+
+      &--primary {
+        background: $button;
+        color: #fff;
+        border: 1px solid $button;
+      }
+
+      &--outline {
+        border: 1px solid $fcolor;
+        color: $fcolor;
+      }
+    }
+  }
+
+  @media (max-width: 900px) {
+    padding: 36px 0 8px;
+    h1 { font-size: clamp(32px, 7vw, 46px); }
+    &__text { max-width: 460px; }
+  }
+
+  @media (max-width: 480px) {
+    h1 { font-size: 30px; }
+    &__text { font-size: 13px; }
+    &__buttons .btn { padding: 11px 24px; }
+  }
+}
+
+.cards {
+  display: flex;
+  gap: 40px;
+  margin-top: 50px;
+
+  .card {
+    h2 {
+      font-size: 28px;
+      font-weight: 700;
+      color: $fcolor;
+      margin: 0 0 6px;
+    }
+
+    p {
+      font-size: 12px;
+      line-height: 1.4;
+      color: #999;
+      margin: 0;
+    }
+  }
+
+  @media (max-width: 900px) {
+    margin-top: 32px;
+  }
+
+  @media (max-width: 480px) {
+    gap: 24px;
+    .card h2 { font-size: 24px; }
+  }
+}
