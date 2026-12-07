@@ -12,13 +12,15 @@
   grid-template-columns: 1fr 1fr;
   grid-template-rows: auto 1fr;
   -moz-column-gap: 2rem;
-       column-gap: 2rem;
+  column-gap: 2rem;
 }
+
 @media (max-width: 1200px) {
   .parient {
     width: 88%;
   }
 }
+
 @media (max-width: 900px) {
   .parient {
     width: 92%;
@@ -30,6 +32,7 @@
     grid-template-rows: auto auto 440px;
   }
 }
+
 @media (max-width: 480px) {
   .parient {
     width: 94%;
@@ -44,12 +47,14 @@
   align-items: center;
   font-family: sans-serif;
 }
+
 .header__logo {
   font-size: 1.25rem;
   font-weight: 700;
   color: #1a1a1a;
   text-decoration: none;
 }
+
 .header__nav ul {
   display: flex;
   gap: 2.5rem;
@@ -57,15 +62,18 @@
   padding: 0;
   list-style: none;
 }
+
 .header__nav a {
   font-size: 0.875rem;
   color: #1a1a1a;
   text-decoration: none;
   transition: color 0.2s;
 }
+
 .header__nav a:hover {
   color: rgb(176.4967741935, 177.1677419355, 229.5032258065);
 }
+
 .header__cta {
   justify-self: end;
   padding: 0.6rem 1.75rem;
@@ -77,13 +85,16 @@
   text-decoration: none;
   transition: opacity 0.2s;
 }
+
 .header__cta:hover {
   opacity: 0.85;
 }
+
 @media (max-width: 768px) {
   .header {
     grid-template-columns: 1fr auto;
   }
+
   .header__nav {
     display: none;
   }
@@ -95,6 +106,7 @@
   z-index: 2;
   padding: 20px 0;
 }
+
 .left h1 {
   font-size: clamp(32px, 3vw, 52px);
   line-height: 1.15;
@@ -102,6 +114,7 @@
   color: #1a1a1a;
   margin: 0 0 24px;
 }
+
 .left__text {
   max-width: 380px;
   font-size: 14px;
@@ -109,11 +122,13 @@
   color: #1a1a1a;
   margin: 0 0 32px;
 }
+
 .left__buttons {
   display: flex;
   flex-wrap: wrap;
   gap: 14px;
 }
+
 .left__buttons .btn {
   padding: 12px 30px;
   border-radius: 50px;
@@ -122,36 +137,45 @@
   text-decoration: none;
   transition: transform 0.2s;
 }
+
 .left__buttons .btn:hover {
   transform: translateY(-2px);
 }
+
 .left__buttons .btn--primary {
   background: #8a8bd9;
   color: #fff;
   border: 1px solid #8a8bd9;
 }
+
 .left__buttons .btn--outline {
   border: 1px solid #1a1a1a;
   color: #1a1a1a;
 }
+
 @media (max-width: 900px) {
   .left {
     padding: 36px 0 8px;
   }
+
   .left h1 {
     font-size: clamp(32px, 7vw, 46px);
   }
+
   .left__text {
     max-width: 460px;
   }
 }
+
 @media (max-width: 480px) {
   .left h1 {
     font-size: 30px;
   }
+
   .left__text {
     font-size: 13px;
   }
+
   .left__buttons .btn {
     padding: 11px 24px;
   }
@@ -162,27 +186,32 @@
   gap: 40px;
   margin-top: 50px;
 }
+
 .cards .card h2 {
   font-size: 28px;
   font-weight: 700;
   color: #1a1a1a;
   margin: 0 0 6px;
 }
+
 .cards .card p {
   font-size: 12px;
   line-height: 1.4;
   color: #999;
   margin: 0;
 }
+
 @media (max-width: 900px) {
   .cards {
     margin-top: 32px;
   }
 }
+
 @media (max-width: 480px) {
   .cards {
     gap: 24px;
   }
+
   .cards .card h2 {
     font-size: 24px;
   }
@@ -192,6 +221,7 @@
   position: relative;
   height: 100%;
 }
+
 .right::before {
   content: "";
   position: absolute;
@@ -199,6 +229,7 @@
   background: radial-gradient(ellipse 45% 50% at 50% 38%, rgba(138, 139, 217, 0.5) 0%, rgba(138, 139, 217, 0) 100%), radial-gradient(ellipse 36% 45% at 38% 82%, rgba(94, 224, 192, 0.35) 0%, rgba(94, 224, 192, 0) 100%);
   pointer-events: none;
 }
+
 .right img {
   position: absolute;
   bottom: 0;
@@ -209,6 +240,7 @@
   max-width: none;
   pointer-events: none;
 }
+
 .right .tag {
   position: absolute;
   display: flex;
@@ -222,6 +254,7 @@
   color: #1a1a1a;
   white-space: nowrap;
 }
+
 .right .tag .icon {
   position: absolute;
   left: -18px;
@@ -233,72 +266,88 @@
   place-items: center;
   font-size: 15px;
 }
+
 .right .tag-1 {
   top: 27%;
   left: 74%;
 }
+
 .right .tag-2 {
   top: 50%;
   left: 78%;
 }
+
 .right .tag-3 {
   top: 73%;
   left: 66%;
 }
+
 @media (max-width: 1200px) {
   .right .tag {
     font-size: 12px;
     padding: 5px 16px 5px 30px;
   }
+
   .right .tag .icon {
     width: 30px;
     height: 30px;
     left: -15px;
     font-size: 13px;
   }
+
   .right .tag-1 {
     left: 76%;
   }
+
   .right .tag-2 {
     left: 72%;
   }
+
   .right .tag-3 {
     left: 60%;
   }
 }
+
 @media (max-width: 900px) {
   .right .tag-1 {
     top: 20%;
     left: 66%;
   }
+
   .right .tag-2 {
     top: 46%;
     left: 66%;
   }
+
   .right .tag-3 {
     top: 70%;
     left: 56%;
   }
 }
+
 @media (max-width: 480px) {
   .right .tag {
     font-size: 10.5px;
     padding: 4px 12px 4px 24px;
   }
+
   .right .tag .icon {
     width: 24px;
     height: 24px;
     left: -12px;
     font-size: 10px;
   }
+
   .right .tag-1 {
     top: 20%;
     left: 68%;
   }
+
   .right .tag-2 {
     top: 42%;
     left: 60%;
   }
+
   .right .tag-3 {
     top: 68%;
     left: 44%;
@@ -316,12 +365,14 @@
   align-items: center;
   row-gap: 22px;
 }
+
 .footer__logo {
   font-size: 1.25rem;
   font-weight: 700;
   color: #fff;
   text-decoration: none;
 }
+
 .footer__links {
   display: flex;
   gap: 2rem;
@@ -329,6 +380,7 @@
   padding: 0;
   list-style: none;
 }
+
 .footer__links a {
   font-size: 0.875rem;
   color: #fff;
@@ -336,15 +388,18 @@
   opacity: 0.9;
   transition: opacity 0.2s;
 }
+
 .footer__links a:hover {
   opacity: 1;
   text-decoration: underline;
 }
+
 .footer__social {
   justify-self: end;
   display: flex;
   gap: 12px;
 }
+
 .footer__social a {
   width: 38px;
   height: 38px;
@@ -356,10 +411,12 @@
   text-decoration: none;
   transition: background 0.2s, transform 0.2s;
 }
+
 .footer__social a:hover {
   background: #8a8bd9;
   transform: translateY(-2px);
 }
+
 .footer__copy {
   grid-column: 1/-1;
   margin: 0;
@@ -369,11 +426,13 @@
   text-align: center;
   opacity: 0.9;
 }
+
 @media (max-width: 1200px) {
   .footer {
     width: 88%;
   }
 }
+
 @media (max-width: 900px) {
   .footer {
     width: 92%;
@@ -382,14 +441,17 @@
     text-align: center;
     margin-bottom: 32px;
   }
+
   .footer__social {
     justify-self: center;
   }
 }
+
 @media (max-width: 480px) {
   .footer {
     width: 94%;
   }
+
   .footer__links {
     flex-wrap: wrap;
     justify-content: center;
@@ -399,4 +461,6 @@
 
 body {
   background-color: rgba(57, 149, 220, 0.601);
-}/*# sourceMappingURL=style.css.map */
+}
+
+/*# sourceMappingURL=style.css.map */
